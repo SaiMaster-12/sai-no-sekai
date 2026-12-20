@@ -1,0 +1,46 @@
+# Environment secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Nextcloud runtime data and private configuration
+config/
+data/
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+ENV/
+
+# Node / frontend
+node_modules/
+**/node_modules/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Logs and local databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# Private credentials and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Temporary test file
+test_upload.txt
